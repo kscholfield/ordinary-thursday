@@ -39,21 +39,18 @@ fixed-height wrappers or forced crops. New archival photographs should retain
 explicit intrinsic width and height attributes and follow the originals/web
 folder convention above.
 
-## Anniversary-year archives
+## Archives and upcoming journeys
 
-The `thursdays/index.html` and `travel/index.html` pages show the current
-anniversary year (Year Two: August 5, 2026–August 4, 2027). Each category's
-`year-one.html` holds Year One (August 5, 2025–August 4, 2026).
-Both use a shared year selector. Preserve the existing travel-summary URLs,
-image paths, and Thursday entry date anchors when extending these archives.
-The Thursday index forwards older date bookmarks to the Year One page.
+Travel's `index.html` lists all published travel posts in reverse chronological
+order. Its selector contains Past Travels and Upcoming. Keep summary URLs and
+image paths unchanged. `travel/year-one.html` remains available for existing
+bookmarks and points readers to the combined list.
 
-Travel summaries spanning August 5 remain whole and are filed by their start
-date. The standalone `What a Year` retrospective belongs to Year One.
+Thursdays remains divided into anniversary years beginning August 5. Its index
+shows Year Two (August 5, 2026–August 4, 2027); `thursdays/year-one.html` holds
+Year One. Keep year navigation at the top and prominent continuation links with
+date ranges at the bottom of both pages. Preserve date anchors and the index's
+forwarding of older date bookmarks to Year One.
 
-Travel’s `upcoming.html` page contains “On the Horizon” for confirmed upcoming
-journeys. The Travel selector aligns Upcoming, Year Two, and Year One; the
-index continues to open Year Two by default. Update it as plans firm up, and remove a completed journey when its
-travel summary is published. At the next anniversary, archive Year Two under
-a stable year-specific filename, update both selectors, and make the indexes
-show the new current year.
+Travel's `upcoming.html` contains On the Horizon for confirmed journeys. Remove
+completed locations as travel progresses, keeping current and future stops.

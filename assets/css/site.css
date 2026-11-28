@@ -250,3 +250,10 @@ h3 { font-size: clamp(1.3rem, 2vw, 1.7rem); }
 .travel-lead { margin: 0 0 3rem; }
 .travel-lead img { display: block; width: 100%; height: auto; object-fit: contain; }
 .travel-lead figcaption { max-width: var(--reading); }
+
+/* Continue reading the Thursday archive. */
+.archive-pagination { margin-top: 3rem; padding-block: 2rem; border-top: 1px solid var(--rule); border-bottom: 1px solid var(--rule); }
+.archive-pagination a { display: inline-block; max-width: 100%; padding-block: 0.5rem; color: var(--ink); text-decoration: none; }
+.archive-pagination strong { display: block; font-family: var(--serif); font-size: 1.4rem; line-height: 1.4; }
+.archive-pagination span { display: block; margin-top: 0.5rem; color: var(--muted); font-size: 1rem; }
+.archive-pagination a:hover strong, .archive-pagination a:focus-visible strong { text-decoration: underline; }
